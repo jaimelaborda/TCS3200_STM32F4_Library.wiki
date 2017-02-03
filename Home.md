@@ -1,4 +1,4 @@
-ion ----------------------------*/#Indice
+#Indice
 1. [Introducción](#1-introducción)
 2. [Características técnicas](#2-características-técnicas)
 3. [Diagrama de Bloques](#3-diagrama-de-bloques)
