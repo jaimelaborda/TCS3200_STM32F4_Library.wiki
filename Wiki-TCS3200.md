@@ -1,5 +1,3 @@
-#Sensor Color-to-frequency TCS3200/TCS3210
-
 #Indice
 1. [Introducción](#1-introducción)
 2. [Características técnicas](#2-características-técnicas)
