@@ -47,9 +47,9 @@ Para facilitar el trabajo con el sensor, disponemos de un módulo integrado que 
 
 A continuación mostramos la configuración física del chip:
 
-{image:worksite:/CarpetaPública/Sensor de color TCS3200/Color_Sensor_1.jpg | PinOut TCS3200}
+![](https://github.com/jaimelaborda/TCS3200_STM32F4_Library/blob/master/wiki/Color_Sensor_1.jpg)
 
-{image:worksite:/CarpetaPública/Sensor de color TCS3200/chip.jpg | Chip TCS3200}
+![](https://github.com/jaimelaborda/TCS3200_STM32F4_Library/blob/master/wiki/chip.jpg)
 
 Como se puede observar, en el TCS3200, el conversor de luz a frecuencia lee una matriz de 8x8 fotodiodos. 16 fotodiodos tienen filtros azules, 16 tienen filtros verdes, 16 tienen filtros rojos y 16 son transparentes sin ningún filtro.
 
@@ -61,7 +61,7 @@ Configurando los pines S2 y S3 configuraremos que fotodiodos están activos en c
 
 ##5. PinOut del módulo integrado
 
-{image:worksite:/CarpetaPública/Sensor de color TCS3200/TCS3200 module diagram.png| PinOut Módulo}
+![](https://github.com/jaimelaborda/TCS3200_STM32F4_Library/blob/master/wiki/TCS3200%20module%20diagram.png)
 
 
 ##6. Configuración inicial
@@ -70,7 +70,7 @@ Para empezar a trabajar con el módulo integrado necesitaremos configurar varios
 
 En primer lugar, creamos una función para configurar los pines de salida que utilizaremos para configurar el sensor (S0, S1, S2, S3). Estos pines se configurarán como salidas e irán conectados al puerto B como indica la tabla siguiente:
 
-{image:worksite:/CarpetaPública/Sensor de color TCS3200/tabla_pines_stm.PNG| Table pines STM32F4}  
+![](https://github.com/jaimelaborda/TCS3200_STM32F4_Library/blob/master/wiki/tabla_pines_stm.PNG)
 
 La función es la siguiente:
 
@@ -169,7 +169,7 @@ Antes de leer la frecuencia de salida del sensor debemos de configurarlo mediant
 
 Para obtener un mayor nivel de abstracción a la hora de usar el sensor, se han creado dos funciones que escriben en los pines del sensor y lo configuran de acuerdo a la tabla adjunta.
 
-{image:worksite:/CarpetaPública/Sensor de color TCS3200/modes_and_filter.PNG| PinOut Módulo}
+![](https://github.com/jaimelaborda/TCS3200_STM32F4_Library/blob/master/wiki/modes_and_filter.PNG)
 
 La función *void Set_Scaling (uint8_t mode)* configura el factor de escala escribiendo en los pines S0 y S1 como se observa en la implementación de la función:
 
@@ -353,8 +353,8 @@ El proceso de calibración se realiza siguiendo los siguientes pasos para cada c
 Los valores claros corresponden a frecuencias mayores que los valores oscuros. Cogiendo los dos extremos de color conseguimos, teóricamente, calibrar correctamente el color.
 
 Para facilitar la calibración se puede imprimir (en color) la siguiente hoja de calibración: 
-[Hoja de calibración 1](https://poliformat.upv.es/access/content/group/GRA_12165_2016/CarpetaP%C3%BAblica/Sensor%20de%20color%20TCS3200/plantilla%20calibracion%20color_0.pdf})
-[Hoja de calibración 2](https://poliformat.upv.es/access/content/group/GRA_12165_2016/CarpetaP%C3%BAblica/Sensor%20de%20color%20TCS3200/plantilla%20calibracion%20color_1.pdf)
+[Hoja de calibración 1](https://github.com/jaimelaborda/TCS3200_STM32F4_Library/blob/master/wiki/plantilla%20calibracion%20color_0.pdf})
+[Hoja de calibración 2](https://github.com/jaimelaborda/TCS3200_STM32F4_Library/blob/master/wiki/plantilla%20calibracion%20color_1.pdf)
 
 ##12. Video de Ejemplo
 
