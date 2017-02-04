@@ -23,7 +23,7 @@ Los pines de entradas y salida permiten ser conectados directamente a un microco
 
 Para facilitar el trabajo con el sensor, disponemos de un módulo integrado que incluye al sensor junto a 4 LED's blancos para iluminar la superficie a escanear y los correspondientes pines de entrada y salida accesibles.
 
-{image:worksite:/CarpetaPública/Sensor de color TCS3200/ModuloIntegrado.PNG|Módulo integrado}
+![](https://github.com/jaimelaborda/TCS3200_STM32F4_Library/blob/master/wiki/ModuloIntegrado.PNG)
 
 ##2. Características técnicas
 
@@ -37,11 +37,11 @@ Para facilitar el trabajo con el sensor, disponemos de un módulo integrado que 
 * Se comunica directamente con un microcontrolador (PIC, Arduino, etc.)
 * Frecuencia de salida a fondo de escala y color programables
 * Coeficiente de temperatura estable 200 ppm/°C 
-* Para más información, consultar la datasheet en el siguiente enlace: {link:Datasheet TCS3200|worksite:/CarpetaPública/Sensor de color TCS3200/Datasheet TCS3200.pdf}
+* Para más información, consultar la datasheet en el siguiente enlace: [Datasheet TCS3200](https://github.com/jaimelaborda/TCS3200_STM32F4_Library/raw/master/wiki/Datasheet%20TCS3200.pdf)
 
 ##3. Diagrama de bloques
 
-{image:worksite:/CarpetaPública/Sensor de color TCS3200/Diagrama_bloques_TCS3200.PNG|Diagrama de bloques TCS3200}
+![](https://github.com/jaimelaborda/TCS3200_STM32F4_Library/blob/master/wiki/Diagrama_bloques_TCS3200.PNG)
 
 ##4. PinOut del TCS3200
 
