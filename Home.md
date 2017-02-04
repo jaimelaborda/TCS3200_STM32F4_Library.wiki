@@ -353,7 +353,7 @@ El proceso de calibración se realiza siguiendo los siguientes pasos para cada c
 Los valores claros corresponden a frecuencias mayores que los valores oscuros. Cogiendo los dos extremos de color conseguimos, teóricamente, calibrar correctamente el color.
 
 Para facilitar la calibración se puede imprimir (en color) la siguiente hoja de calibración: 
-[Hoja de calibración 1](https://github.com/jaimelaborda/TCS3200_STM32F4_Library/blob/master/wiki/plantilla%20calibracion%20color_0.pdf})
+[Hoja de calibración 1](https://github.com/jaimelaborda/TCS3200_STM32F4_Library/blob/master/wiki/plantilla%20calibracion%20color_0.pdf)
 [Hoja de calibración 2](https://github.com/jaimelaborda/TCS3200_STM32F4_Library/blob/master/wiki/plantilla%20calibracion%20color_1.pdf)
 
 ##12. Video de Ejemplo
