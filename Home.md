@@ -1,4 +1,4 @@
-#Indice
+# Indice
 1. [Introducción](#1-introducción)
 2. [Características técnicas](#2-características-técnicas)
 3. [Diagrama de Bloques](#3-diagrama-de-bloques)
@@ -13,7 +13,7 @@
 12. [Bibliografía](#13-bibliografia])
 
 
-##1. Introducción
+## 1. Introducción
 
 En esta página vamos a hablar de cómo configurar e implementar el uso de un sensor que traduce colores emitidos por luces LED a frecuencia, detectando así de qué color se trata.
 
@@ -25,7 +25,7 @@ Para facilitar el trabajo con el sensor, disponemos de un módulo integrado que 
 
 ![](https://github.com/jaimelaborda/TCS3200_STM32F4_Library/blob/master/wiki/ModuloIntegrado.PNG)
 
-##2. Características técnicas
+## 2. Características técnicas
 
 * Escala la frecuencia de salida
 * Opera desde una sola fuente de alimentación de 2.7 a 5.5V
@@ -39,11 +39,11 @@ Para facilitar el trabajo con el sensor, disponemos de un módulo integrado que 
 * Coeficiente de temperatura estable 200 ppm/°C 
 * Para más información, consultar la datasheet en el siguiente enlace: [Datasheet TCS3200](https://github.com/jaimelaborda/TCS3200_STM32F4_Library/raw/master/wiki/Datasheet%20TCS3200.pdf)
 
-##3. Diagrama de bloques
+## 3. Diagrama de bloques
 
 ![](https://github.com/jaimelaborda/TCS3200_STM32F4_Library/blob/master/wiki/Diagrama_bloques_TCS3200.PNG)
 
-##4. PinOut del TCS3200
+## 4. PinOut del TCS3200
 
 A continuación mostramos la configuración física del chip:
 
@@ -59,12 +59,12 @@ Todos los fotodiodos del mismo tipo de filtro están conectados en paralelo.
 
 Configurando los pines S2 y S3 configuraremos que fotodiodos están activos en cada momento.
 
-##5. PinOut del módulo integrado
+## 5. PinOut del módulo integrado
 
 ![](https://github.com/jaimelaborda/TCS3200_STM32F4_Library/blob/master/wiki/TCS3200%20module%20diagram.png)
 
 
-##6. Configuración inicial
+## 6. Configuración inicial
 
 Para empezar a trabajar con el módulo integrado necesitaremos configurar varios pines GPIO para las entradas y salidas, un timer en modo captura y una interrupción para capturar y medir el ancho del pulso, que posteriormente se traduce a frecuencia y, finalmente, a color.
 
@@ -163,7 +163,7 @@ Además, se configura una [interrupción|Interrupciones] del periférico Timer 3
 En cuanto a la base de tiempos escogida, hemos elegido cuentas de 1us dado que nos da una resolución adecuada para la tarea que vamos a desarrollar(1MHz).
 
 
-##7. Configuración de escala y filtro color
+## 7. Configuración de escala y filtro color
 
 Antes de leer la frecuencia de salida del sensor debemos de configurarlo mediante los pines S0, S1, S2 y S3. Los primeros (S0 y S1) configuran el factor de escala por el que multiplica la frecuencia de salida, mientras que el S2 y S3 configuran el filtro de color que se aplica a la matriz de fototransistores, y con ello, el color que se va a leer.
 
@@ -225,7 +225,7 @@ Para la función de configuración del filtro se ha realizado una función simil
     }
 
 
-##8. Lectura de Color
+## 8. Lectura de Color
 
 Para facilitar la lectura de color mediante interrupción, hemos preparado una función de lectura para cada color. Dicha función configura el filtro necesario, habilita la interrupción del timer, espera a que la frecuencia sea leída y por último, hace la conversión de frecuencia a código RGB.
 
@@ -313,7 +313,7 @@ El valor de frecuencia es leído mediante el manejador de interrupción del TIM3
     }
 Dicha función es ejecutada cada vez que se lee un flanco de subida en el pin PB0. La función se encarga de registrar el instante de tiempo en el que se produce cada uno de los dos flancos y los almacena en las variables TimeColor_L y TimeColor_H, para luego calcular la diferencia y con ello el periodo, para después ser traducido en la función GetColor a frecuencia y posteriormente a código RGB.
 
-##10. Librería TCS3200 para STM32F4
+## 10. Librería TCS3200 para STM32F4
 Para facilitar la lectura del sensor TCS3200 se ha creado una librería que encierra todas las funciones descritas a continuación, dicha librería aporta un mayor nivel de abstracción a la hora de realizar cualquiera diseño de sistema embebido donde se requiera el uso de dicho sensor y permite al desarollador centrarse en el problema principal a resolver.
 
 La librería puede ser descargada desde el siguiente enlace:  [Librería TCS3200 para STM32F4](https://poliformat.upv.es/access/content/group/GRA_12165_2016/CarpetaP%C3%BAblica/Sensor%20de%20color%20TCS3200/tcs3200_library.zip)
@@ -329,7 +329,7 @@ Estás son las funciones de las que dispone la librería:
     
     void TIM3_IRQHandler(void); //Manejador de interrupción del TIM
 
-##11. Calibración del sensor
+## 11. Calibración del sensor
 
 El sensor es difícil de calibrar y está muy influenciado por la luz ambiente y otros parámetros difíciles de controlar,
 por lo que a veces las lecturas que realiza son erróneas.
@@ -356,10 +356,10 @@ Para facilitar la calibración se puede imprimir (en color) la siguiente hoja de
 [Hoja de calibración 1](https://github.com/jaimelaborda/TCS3200_STM32F4_Library/blob/master/wiki/plantilla%20calibracion%20color_0.pdf)
 [Hoja de calibración 2](https://github.com/jaimelaborda/TCS3200_STM32F4_Library/blob/master/wiki/plantilla%20calibracion%20color_1.pdf)
 
-##12. Video de Ejemplo
+## 12. Video de Ejemplo
 
 Un video de una aplicación a modo de ejemplo de funcionamiento puede ser consultado: 
 [Sensor TCS3200 con STM32F4 y Bluetooth HC-05](https://www.youtube.com/watch?v=qfZFWDSn4_A})
 
 
-##13. Bibliografía
+## 13. Bibliografía
